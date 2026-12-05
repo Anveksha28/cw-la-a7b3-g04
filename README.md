@@ -23,9 +23,9 @@ A travel diary presented through a visual story and a companion website, followi
 - Brazil
 
 ## 4. Project Links
-- **Live Website (GitHub Pages):** [Paste GitHub Pages URL here, e.g., https://username.github.io/cw-la-a7b3-g04/website/]
-- **Figma View-only Link:** https://www.figma.com/design/gP5xzfbPTxuASNErhCfhAh/Untitled?node-id=0-1&t=mxWM05SFlucDm3WP-1
-- **GitHub Repository:** [Paste GitHub Repository URL here, e.g., https://github.com/username/cw-la-a7b3-g04]
+- **Live Website (GitHub Pages):** [https://anveksha28.github.io/cw-la-a7b3-g04/website/](https://anveksha28.github.io/cw-la-a7b3-g04/website/)
+- **Figma View-only Link:** [https://www.figma.com/design/gP5xzfbPTxuASNErhCfhAh/Untitled?node-id=0-1&t=mxWM05SFlucDm3WP-1](https://www.figma.com/design/gP5xzfbPTxuASNErhCfhAh/Untitled?node-id=0-1&t=mxWM05SFlucDm3WP-1)
+- **GitHub Repository:** [https://github.com/Anveksha28/cw-la-a7b3-g04](https://github.com/Anveksha28/cw-la-a7b3-g04)
 
 ## 5. Design System
 ### Colour Palette
